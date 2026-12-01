@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <link rel="icon" type="image/webp" href="assets/images/logo.webp" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Watch real patient transformations, treatment walkthroughs, and expert insights from HSN Super Speciality Hair Transplantation Centre. Video gallery featuring hair restoration results across Bangalore, Chennai & Coimbatore." />
+    <title>Video Gallery | HSN Super Speciality Hair Transplantation Centre</title>
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <!-- Custom Style sheets -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <style>
+        /* Mobile: use dedicated mobile banner image for Video Gallery */
+        /* Desktop: soft cream fade on the left only, so the patient on the right stays clear */
+        body.vg-page .about-hero::before {
+            background: linear-gradient(90deg, rgba(237, 232, 223, 0.92) 0%, rgba(237, 232, 223, 0.55) 35%, rgba(237, 232, 223, 0) 55%) !important;
+        }
+
+        @media (max-width: 991.98px) {
+            body.vg-page #about-hero,
+            body.vg-page .about-hero {
+                background-image: url('assets/images/hsn-images/video-banner-mobile.webp') !important;
+                background-position: calc(100% + 30px) center !important;
+                background-size: cover !important;
+                background-color: #EDE8DF !important;
+            }
+
+            /* Light banner: keep text dark, on the left half, away from the patient's face */
+            body.vg-page #about-hero::before,
+            body.vg-page .about-hero::before {
+                background: linear-gradient(90deg, rgba(237, 232, 223, 0.85) 0%, rgba(237, 232, 223, 0.5) 45%, rgba(237, 232, 223, 0) 65%) !important;
+            }
+
+            body.vg-page #about-hero .about-hero-content {
+                max-width: 52% !important;
+            }
+
+            body.vg-page #about-hero .about-hero-title {
+                color: #1d1d1f !important;
+                text-shadow: none !important;
+                font-size: 1.55rem !important;
+                line-height: 1.3 !important;
+            }
+
+            body.vg-page #about-hero .about-hero-title-accent {
+                color: #B08D55 !important;
+                text-shadow: none !important;
+            }
+
+            body.vg-page #about-hero .about-hero-desc {
+                color: #3f4654 !important;
+                text-shadow: none !important;
+                font-size: 13px !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="vg-page">
+
+    <!-- Header Component (loaded dynamically) -->
+    <div id="header-placeholder"></div>
+
+    <!-- Hero Section -->
+    <section class="about-hero" id="about-hero"
+        style="background-image: url('assets/images/hsn-images/video-banner-hsn.webp'); background-position: right top 85px; background-size: cover;">
+        <div class="about-hero-container">
+            <div class="about-hero-content mt-5" data-reveal="slide-right">
+                <!-- <span class="about-hero-label section-subtitle">HSN SUPER SPECIALITY</span> -->
+
+                <h1 class="about-hero-title">
+                    Video<br>
+                    <span class="about-hero-title-accent">Gallery</span>
+                </h1>
+
+                <p class="about-hero-desc">
+                    Watch real patient transformations, treatment walkthroughs, and expert insights from our
+                    specialists.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         VIDEO GALLERY SECTION
+         ========================================= -->
+    <section class="vg-section">
+        <div class="container">
+            <div class="text-center mb-5" data-reveal="fade-up">
+                <span class="editorial-label section-subtitle">OUR VIDEOS</span>
+                <h2 class="editorial-title" style="font-family: var(--font-sans); font-size: 46px; font-weight: 700;">
+                    Patient <span class="hr-highlight">Transformations</span>
+                </h2>
+                <p class="editorial-desc mx-auto" style="max-width: 660px; margin-top: 16px;">
+                    Explore our collection of real patient journeys, treatment procedures, and expert explanations from
+                    HSN Super Speciality Hair Transplantation Centre.
+                </p>
+            </div>
+
+            <div class="vg-grid" id="videoGalleryGrid">
+
+                <!-- Video 18 ”” Short (Beard/hair short) -->
+                <div class="vg-card" data-video-id="p-j7wTq5hNE" data-video-type="short"
+                    data-video-url="https://youtube.com/shorts/p-j7wTq5hNE">
+                    <div class="vg-thumb">
+                        <img src="https://img.youtube.com/vi/p-j7wTq5hNE/hqdefault.jpg" alt="Hair Transplantation Telugu"
+                            loading="lazy" />
+                        <div class="vg-play"></div>
+                        <span class="vg-badge-short"><i class="bi bi-lightning-fill"></i> Short</span>
+                    </div>
+                </div>
+
+                <!-- Short: Hair Transplantation (doctor explains) -->
+                <div class="vg-card" data-video-id="timjnIUNcXs" data-video-type="short"
+                    data-video-url="https://youtube.com/shorts/timjnIUNcXs">
+                    <div class="vg-thumb">
+                        <img src="https://img.youtube.com/vi/timjnIUNcXs/hqdefault.jpg" alt="Hair Transplantation"
+                            loading="lazy" />
+                        <div class="vg-play"></div>
+                        <span class="vg-badge-short"><i class="bi bi-lightning-fill"></i> Short</span>
+                    </div>
+                </div>
+
+                <!-- Short: Hair Transplantation Kannada -->
+                <div class="vg-card" data-video-id="v0PQeo6X60c" data-video-type="short"
+                    data-video-url="https://youtube.com/shorts/v0PQeo6X60c">
+                    <div class="vg-thumb">
+                        <img src="https://img.youtube.com/vi/v0PQeo6X60c/hqdefault.jpg"
+                            alt="Hair Transplantation Kannada - Dont do this in Hair Transplant" loading="lazy" />
+                        <div class="vg-play"></div>
+                        <span class="vg-badge-short"><i class="bi bi-lightning-fill"></i> Short</span>
+                    </div>
+                </div>
+
+                <!-- Short: IP Program introduced by HSN -->
+                <div class="vg-card" data-video-id="vta9bOV9nJM" data-video-type="short"
+                    data-video-url="https://youtube.com/shorts/vta9bOV9nJM">
+                    <div class="vg-thumb">
+                        <img src="https://img.youtube.com/vi/vta9bOV9nJM/hqdefault.jpg"
+                            alt="IP Program introduced by HSN" loading="lazy" />
+                        <div class="vg-play"></div>
+                        <span class="vg-badge-short"><i class="bi bi-lightning-fill"></i> Short</span>
+                    </div>
+                </div>
+
+                <!-- Short: Telugu Hair Transplantation HSN High Density -->
+                <div class="vg-card" data-video-id="e0lP2pdMlB0" data-video-type="short"
+                    data-video-url="https://youtube.com/shorts/e0lP2pdMlB0">
+                    <div class="vg-thumb">
+                        <img src="https://img.youtube.com/vi/e0lP2pdMlB0/hqdefault.jpg"
+                            alt="Telugu Hair Transplantation - HSN High Density" loading="lazy" />
+                        <div class="vg-play"></div>
+                        <span class="vg-badge-short"><i class="bi bi-lightning-fill"></i> Short</span>
+                    </div>
+                </div>
+
+                <!-- Short: HSN clinic -->
+                <div class="vg-card" data-video-id="UT9OOH0FmkI" data-video-type="short"
+                    data-video-url="https://youtube.com/shorts/UT9OOH0FmkI">
+                    <div class="vg-thumb">
+                        <img src="https://img.youtube.com/vi/UT9OOH0FmkI/hqdefault.jpg" alt="HSN Hair Transplantation"
+                            loading="lazy" />
+                        <div class="vg-play"></div>
+                        <span class="vg-badge-short"><i class="bi bi-lightning-fill"></i> Short</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Lightbox Modal -->
+    <div class="modal fade vg-modal" id="vgVideoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <div class="vg-iframe-wrap" id="vgIframeWrap">
+                        <iframe id="vgIframe" src="" title="HSN Video Player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="text-center pt-3">
+                        <a id="vgYoutubeLink" href="#" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline-light rounded-pill px-4 py-2"
+                            style="font-size: 13px; font-weight: 500; background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.25); color: #fff;">
+                            <i class="bi bi-youtube text-danger me-2" style="font-size: 16px;"></i> Watch Video on
+                            YouTube
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Component (loaded dynamically) -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Bootstrap 5 JS Bundle (with Popper) CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Lucide Vector Icons Engine CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Component Loader -->
+    <script src="assets/js/load-components.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <!-- Video Gallery Script -->
+    <script>
+        (function () {
+            'use strict';
+
+            var modalEl = document.getElementById('vgVideoModal');
+            var iframe = document.getElementById('vgIframe');
+            var iframeWrap = document.getElementById('vgIframeWrap');
+            var youtubeLink = document.getElementById('vgYoutubeLink');
+
+            // Attach click handlers to all video cards
+            var cards = document.querySelectorAll('.vg-card');
+            cards.forEach(function (card) {
+                card.addEventListener('click', function () {
+                    var videoId = card.getAttribute('data-video-id');
+                    var videoType = card.getAttribute('data-video-type');
+                    var videoUrl = card.getAttribute('data-video-url');
+
+                    // Build youtube-nocookie embed URL with origin
+                    var originParam = encodeURIComponent(window.location.origin || '');
+                    var embedUrl = 'https://www.youtube-nocookie.com/embed/' + videoId + '?autoplay=1&rel=0&modestbranding=1&enablejsapi=1' + (originParam ? '&origin=' + originParam : '');
+
+                    // Set direct YouTube link
+                    if (youtubeLink) {
+                        youtubeLink.href = videoUrl || ('https://www.youtube.com/watch?v=' + videoId);
+                    }
+
+                    // Adjust aspect ratio for shorts
+                    if (videoType === 'short') {
+                        iframeWrap.classList.add('is-short');
+                    } else {
+                        iframeWrap.classList.remove('is-short');
+                    }
+
+                    iframe.src = embedUrl;
+
+                    // Open modal
+                    var bsModal = new bootstrap.Modal(modalEl);
+                    bsModal.show();
+                });
+            });
+
+            // Stop video when modal closes
+            modalEl.addEventListener('hidden.bs.modal', function () {
+                iframe.src = '';
+                iframeWrap.classList.remove('is-short');
+            });
+
+            // Scroll reveal animation for cards
+            var observer = new IntersectionObserver(
+                function (entries) {
+                    entries.forEach(function (entry, index) {
+                        if (entry.isIntersecting) {
+                            // Stagger the animation
+                            var delay = Array.prototype.indexOf.call(cards, entry.target) % 3 * 100;
+                            setTimeout(function () {
+                                entry.target.style.opacity = '1';
+                                entry.target.style.transform = 'translateY(0)';
+                            }, delay);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                },
+                { threshold: 0.1 }
+            );
+
+            cards.forEach(function (card) {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        })();
+    </script>
+
+    <!-- Start of plumb5 Embed Code -->
+    <script type='text/javascript' >
+    (function () {
+    var p5 = document.createElement('script');
+    p5.type = 'text/javascript';
+    p5.src = 'https://src.plumb5.com/hsnht_com.js';
+    var p5s = document.getElementsByTagName('script')[0];
+    p5s.parentNode.insertBefore(p5, p5s);
+    })();
+    </script>
+    <!-- End of plumb5 Embed Code -->
+</body>
+
+</html>
