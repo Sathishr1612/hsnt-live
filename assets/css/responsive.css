@@ -1,7 +1,8 @@
 /* responsive.css - Custom viewport overrides for HSN Hair Transplant Centre */
 
 @media (max-width: 991.98px) {
-  body {
+  /* Reserve space only on pages that actually have the mobile sticky bar */
+  body:has(.mobile-sticky-bar) {
     padding-bottom: 60px !important;
   }
 
