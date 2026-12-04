@@ -7354,8 +7354,63 @@ a.luxury-service-item {
 .playlist-card.active-video {
   border-color: var(--color-secondary) !important;
   border-opacity: 1 !important;
-  transform: translateX(-5px);
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Playlist responsive fixes: no horizontal clipping, text truncates inside card */
+.playlist-container {
+  overflow-x: hidden !important;
+  padding: 4px 6px 4px 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-secondary) transparent;
+}
+
+.playlist-card {
+  min-width: 0;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.playlist-card:hover {
+  transform: none !important;
+}
+
+.playlist-info {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.playlist-info h4 {
+  max-width: 100%;
+}
+
+@media (min-width: 992px) {
+  .playlist-container {
+    max-height: 450px !important;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .playlist-container {
+    max-height: 340px !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .playlist-container {
+    max-height: 300px !important;
+  }
+  .playlist-card {
+    padding: 0.6rem !important;
+    gap: 0.75rem !important;
+  }
+  .playlist-thumbnail {
+    width: 80px !important;
+    height: 56px !important;
+  }
+  .playlist-info h4 {
+    font-size: 0.9rem !important;
+  }
 }
 
 
